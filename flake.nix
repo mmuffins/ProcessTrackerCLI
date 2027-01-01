@@ -11,7 +11,7 @@
       pkgs = import nixpkgs {
         inherit system;
       };
-      appVersion = "1.0.1361";
+      appVersion = "1.0.1391";
       dotnetVersion = "10_0";
     in {
       inherit system;
